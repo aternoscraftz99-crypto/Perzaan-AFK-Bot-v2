@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "serveropner",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
     "ip": "schoolcraftz9-M6ay.aternos.me",
